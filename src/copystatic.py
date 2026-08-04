@@ -4,7 +4,7 @@ import shutil
 
 def copy_static():
     source = "static"
-    destination = "public"
+    destination = "docs"
 
     # Delete destination if it exists
     if os.path.exists(destination):
