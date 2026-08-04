@@ -8,7 +8,7 @@ def split_nodes_delimiter(old_nodes: list[TextNode], delimiter: str, text_type: 
             continue
         newnodes = node.text.split(delimiter)
         if len(newnodes) % 2 != 1:
-            raise Exception("Invalid markdown syntax")
+            raise ValueError("Invalid markdown syntax")
         else:
             for i in range(len(newnodes)):
                 if newnodes[i]=="":
@@ -20,7 +20,6 @@ def split_nodes_delimiter(old_nodes: list[TextNode], delimiter: str, text_type: 
     return newlist
 
     
-
 
 
 

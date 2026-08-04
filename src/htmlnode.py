@@ -15,7 +15,7 @@ class HTMLNode:
         fstring = ""
         for key, value in self.props.items():
             if fstring == "":
-                fstring = f"{key}={value}"
+                fstring = f'{key}="{value}"'
             else:
                 fstring = fstring + f" {key}={value}"
         return fstring
